@@ -1,10 +1,12 @@
 import { Outlet } from 'react-router-dom'
+import Banner from '../componets/Banner'
+import Navbar from '../componets/navbar'
 
 const AppLayout = () => {
   return (
     <>
-      <p>Banner</p>
-      <p>Navbar</p>
+      <Banner />
+      <Navbar />
       <main className="min-h-screen">
         <Outlet />
       </main>
