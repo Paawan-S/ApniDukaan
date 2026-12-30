@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import type { Product } from "../../types"
 import { dummyProducts } from "../../assets/assets"
 import { ArrowRightIcon, Link } from "lucide-react"
-import ProductCard from "./productcard"
+import ProductCard from "../productcard"
 
 const PopularProducts = () => {
   const [products, setProducts] = useState<Product[]>([])

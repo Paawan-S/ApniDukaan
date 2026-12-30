@@ -1,6 +1,8 @@
 import { Outlet } from 'react-router-dom'
 import Banner from '../componets/Banner'
 import Navbar from '../componets/navbar'
+import Footer from '../componets/footer'
+import CartSidebar from '../componets/cartsidebar'
 
 const AppLayout = () => {
   return (
@@ -10,8 +12,8 @@ const AppLayout = () => {
       <main className="min-h-screen">
         <Outlet />
       </main>
-      <p>Footer</p>
-      <p>CartSidebar</p>
+      <Footer />
+      <CartSidebar />
     </>
   )
 }
