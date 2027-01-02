@@ -12,6 +12,15 @@ import Checkout from './pages/Checkout'
 import MyOrders from './pages/Myorders'
 import OrderTracking from './pages/OrderTracking'
 import Addresses from './pages/Addresses'
+import DeliveryDashboard from './pages/delivery/DeliveryDashboard'
+import DeliveryLayout from './pages/delivery/DeliveryLayout'
+import DeliveryLogin from './pages/delivery/DeliveryLogin'
+import AdminDeliveryPartners from './pages/admin/AdminDeliveryPartners'
+import AdminOrders from './pages/admin/AdminOrders'
+import AdminProductForm from './pages/admin/AdminProductForm'
+import AdminProducts from './pages/admin/AdminProducts'
+import AdminDashboard from './pages/admin/AdminDashboard'
+import AdminLayout from './pages/admin/AdminLayout'
 
 const App = () => {
   return (
@@ -43,6 +52,21 @@ const App = () => {
             <Route path="addresses" element={<Addresses />} />
           </Route>
         </Route>
+        {/* Admin pages */}
+<Route path="/admin" element={<AdminLayout />}>
+  <Route index element={<AdminDashboard />} />
+  <Route path="products" element={<AdminProducts />} />
+  <Route path="products/new" element={<AdminProductForm />} />
+  <Route path="products/:id/edit" element={<AdminProductForm />} />
+  <Route path="orders" element={<AdminOrders />} />
+  <Route path="delivery-partners" element={<AdminDeliveryPartners />} />
+</Route>
+
+{/* Delivery Partner pages */}
+<Route path="/delivery/login" element={<DeliveryLogin />} />
+<Route path="/delivery" element={<DeliveryLayout />}>
+  <Route index element={<DeliveryDashboard />} />
+</Route>
       </Routes>
     </>
   )
